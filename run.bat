@@ -1,0 +1,6 @@
+@echo off
+echo Installing requirements...
+pip install PyQt5 psutil requests
+echo Launching DackNet-Ops...
+python dacknet_gui.py
+pause
